@@ -71,7 +71,11 @@ return {
             },
             j_mshp_15_amurican_joker = {
                 name = "Amurican Joker",
-                text = { "" },
+                text = {
+                    "Each played card has a",
+                    "{C:green}#1# in #2#{} chance to give",
+                    "{X:mult,C:white}X#3#{} Mult before scoring",
+                },
             },
             j_mshp_16_xenonite_joker = {
                 name = "Xenonite Joker",
@@ -159,8 +163,11 @@ return {
             },
             j_mshp_37_rules_card = {
                 name = "Rules Card",
-                text = { "" },
-            },
+                text = {
+                    "Leftmost {C:attention}3{} cards held in",
+                    "{C:attention}hand{} will score if played",
+                    "hand contains a {C:attention}Three of a Kind{}",
+                },
             j_mshp_38_inconspicuous_joker = {
                 name = "Inconspicuous Joker",
                 text = { "" },
@@ -343,7 +350,11 @@ return {
             },
             j_mshp_83_eternal_golden_braid = {
                 name = "Eternal Golden Braid",
-                text = { "" },
+                text = { 
+                    "Played {C:attention}Gold{} cards give",
+                    "the base {C:blue}Chips{} and {C:red}Mult{} of",
+                    "{C:attention}Three of a Kind{} when scored"
+                },
             },
             j_mshp_84_jimbos_ultimatum = {
                 name = "Jimbo's Ultimatum",
