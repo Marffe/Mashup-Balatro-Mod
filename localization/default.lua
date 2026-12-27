@@ -139,7 +139,11 @@ return {
             },
             j_mshp_31_jimbos_deck_smasher = {
                 name = "Jimbo's Deck Smasher",
-                text = { "" },
+                text = {
+                    "If {C:attention}first hand{} of round has five",
+                    "{C:attention}scoring cards{}, {C:red}destroy{} middle card",
+                    "and score {C:red}#1#{} Chips",
+                },
             },
             j_mshp_32_smashed_joker = {
                 name = "Smashed Joker",
@@ -363,7 +367,10 @@ return {
             },
             j_mshp_85_disappearing_joker = {
                 name = "Disappearing Joker",
-                text = { "" },
+                text = {
+                    "{C:mult}+#1#{} Mult and {X:mult,C:white}X#2#{} Mult",
+                    "on first hand of round",
+                },
             },
             j_mshp_86_stick_juggler = {
                 name = "Stick Juggler",
@@ -431,15 +438,28 @@ return {
             },
             j_mshp_102_a_crew = {
                 name = "A Crew",
-                text = { "" },
+                text = {
+                    "Jokers with a name that starts",
+                    "with a letter from {C:attention}A{} to {C:attention}M{}",
+                    "give {C:mult}+5{} Mult",
+                },
             },
             j_mshp_103_z_crew = {
                 name = "Z Crew",
-                text = { "" },
+                text = {
+                    "Jokers with a name that starts",
+                    "with a letter from {C:attention}N{} to {C:attention}Z{}",
+                    "give {C:chips}+35{} Chips",
+                },
             },
             j_mshp_104_exquisite_corpse = {
                 name = "Exquisite Corpse",
-                text = { "" },
+                text = {
+                    "Adds base {C:chips}Chips{} and {C:mult}Mult{}",
+                    "of the previously {C:attention}played{}",
+                    "poker hand to this hand",
+                    "{C:inactive}(#1#){}",
+                },
             },
             j_mshp_105_can_opener = {
                 name = "Can Opener",
@@ -519,7 +539,12 @@ return {
             },
             j_mshp_124_crackhead = {
                 name = "Crackhead",
-                text = { "" },
+                text = {
+                    "This Joker gains {C:chips}+#1#{} Chips when you",
+                    "play your {C:attention}most played{} hand, loses",
+                    "{C:chips}-#2#{} Chips when a different hand is played",
+                    "{C:inactive}(Currently {C:chips}#3#{} {C:inactive}Chips){}",
+                },
             },
             j_mshp_150_yuno_miles = {
                 name = "Yuno Miles",
@@ -547,6 +572,7 @@ return {
         dictionary = {
             k_mshp_big_stretch_message = "PLACEHOLDER",
             k_mshp_scarlet_forest_message = "PLACEHOLDER",
+            k_mshp_jimbos_deck_smasher_message = "PLACEHOLDER",
         },
     },
 }
