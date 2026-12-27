@@ -27,6 +27,7 @@ SMODS.Joker {
                             xmult_message = {
                                 message = localize({ type = 'variable', key = 'a_xmult', vars = { tostring(card.ability.extra.xmult) } }),
                                 colour = G.C.XMULT,
+                                Xmult_mod = card.ability.extra.xmult, -- I did this bc the XMult was not giving XMult sound
                             },
                         }, played_card)
                     else
