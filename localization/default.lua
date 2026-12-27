@@ -167,6 +167,7 @@ return {
                     "Leftmost {C:attention}3{} cards held in",
                     "{C:attention}hand{} will score if played",
                     "hand contains a {C:attention}Three of a Kind{}",
+                    },
                 },
             j_mshp_38_inconspicuous_joker = {
                 name = "Inconspicuous Joker",
