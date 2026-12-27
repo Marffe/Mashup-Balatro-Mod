@@ -1,5 +1,7 @@
 SMODS.Joker {
     key = "83_eternal_golden_braid",
+    atlas = "placeholder_mashup",
+    pos = { x = 4, y = 5 },
     attributes = { "mult", "chips", "enhancements" },
     rarity = 2,
     cost = 6,
