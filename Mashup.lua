@@ -1,6 +1,7 @@
 Mashup = {}
 
 SMODS.Atlas { key = "placeholder_mashup", path = "placeholder_assets.png", px = 71, py = 95 }
+SMODS.Atlas { key = "jokers1", path = "jokers1-1x_new.png", px = 71, py = 95 }
 
 assert(SMODS.load_file("libs/libs.lua"))()
 assert(SMODS.load_file("libs/unlocks.lua"))()
