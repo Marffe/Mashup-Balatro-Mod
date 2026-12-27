@@ -1,4 +1,6 @@
 SMODS.Joker {
+    atlas = "placeholder_mashup",
+    pos = { x = 6, y = 0 },
     key = "37_rules_card",
     rarity = 3,
     cost = 9,
@@ -9,7 +11,6 @@ SMODS.Joker {
     unlocked = true,
     discovered = true,
     config = {},
-
     calculate = function(self, card, context)
         if context.initial_scoring_step and not card.ability.extra_scoring and G.hand and #G.hand.cards > 0 then
             if context.poker_hands and next(context.poker_hands['Three of a Kind']) then
