@@ -58,10 +58,7 @@ SMODS.Joker {
                     end
                 end
                 if changed then
-                    card_eval_status_text(card, 'extra', nil, nil, nil, {
-                        message = localize("k_mshp_scarlet_forest_message"),
-                        colour = G.C.MULT,
-                    })
+                    card_eval_status_text(card, 'extra', nil, nil, nil, { message = localize("k_mshp_scarlet_forest_message"), colour = G.C.MULT, } )
                 end
                 return true
             end
